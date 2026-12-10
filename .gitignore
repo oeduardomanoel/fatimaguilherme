@@ -8,3 +8,5 @@ meus-videos/*
 repos/*
 !repos/catalogo.json
 .DS_Store
+__pycache__/
+*.pyc
