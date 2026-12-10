@@ -1,0 +1,43 @@
+EDITOR · VERSÃO CELULAR
+Você grava, a IA edita.
+==================================================
+
+O QUE VOCÊ PRECISA
+- App do Claude no celular (iPhone ou Android).
+- Claude com o plano Pro ou Max.
+- Internet. A instalação baixa as ferramentas na nuvem do Claude, não no seu celular.
+
+
+INSTALAÇÃO (uns 10 a 15 minutos)
+
+1. No app do Claude, abra o Claude Code e comece uma sessão nova.
+   Ele roda na nuvem: você não precisa criar nem escolher pasta.
+
+2. Anexe este arquivo .zip (é a versão celular, com menos de 30 MB).
+
+3. Envie esta mensagem junto:
+
+   Instala o Editor pra mim seguindo o arquivo CELULAR.md deste zip.
+
+4. Espere. A IA instala tudo sozinha, pergunta as cores da sua marca e faz
+   um teste. Se ela pedir para aprovar algo, pode aprovar.
+
+
+DEPOIS DE INSTALADO
+
+- Na mesma sessão, anexe o seu vídeo e peça, por exemplo:
+
+   edita esse vídeo. O CTA é "comenta GUIA".
+
+- A IA corta, coloca as palavras animadas e os efeitos sonoros e te manda uma
+  prévia no chat. Peça os ajustes que quiser. O vídeo final chega como arquivo
+  para baixar.
+- O app aceita anexos de até uns 30 MB. Grave em 1080p (não em 4K).
+- Se a sessão for fechada, mande o zip de novo numa sessão nova e peça para
+  instalar.
+
+
+DÚVIDAS
+Pergunte para a própria IA ("deu esse erro, o que faço?") ou veja as aulas do curso.
+
+Editor · @eduardosantos.ia — levilab.site

@@ -1,0 +1,1 @@
+Aqui aparecem os vídeos finais, depois do render (dois cliques no arquivo "Renderizar" de cada projeto).

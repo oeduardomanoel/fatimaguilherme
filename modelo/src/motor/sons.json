@@ -1,0 +1,2343 @@
+{
+ "08-subsonic-b": {
+  "pico": 0.5272,
+  "dur": 6.111,
+  "g": -18.44,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/08-subsonic-b.mp3",
+  "origem": "Editing SFX/08 Subsonic B.wav.wav",
+  "todos": true
+ },
+ "a-few-moments-later": {
+  "pico": 0.2089,
+  "dur": 1.99,
+  "g": -12.09,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/a-few-moments-later.mp3",
+  "origem": "Editing SFX/a few moments later.mp3",
+  "todos": true
+ },
+ "access-denied": {
+  "pico": 0.3702,
+  "dur": 4.372,
+  "g": -19.52,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "erro",
+  "arq": "sons/access-denied.mp3",
+  "origem": "Editing SFX/Access Denied.wav",
+  "todos": true
+ },
+ "access-granted": {
+  "pico": 0.3762,
+  "dur": 1.633,
+  "g": -14.2,
+  "tipo": "ting",
+  "papeis": [],
+  "tag": "acerto",
+  "arq": "sons/access-granted.mp3",
+  "origem": "Editing SFX/Access Granted.wav",
+  "todos": true
+ },
+ "all-type-whoosh": {
+  "pico": 0.4373,
+  "dur": 12.0,
+  "g": -15.48,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "whoosh",
+  "arq": "sons/all-type-whoosh.mp3",
+  "origem": "Editing SFX/All type whoosh.mp3",
+  "todos": true
+ },
+ "animal-crossing-menu": {
+  "pico": 0.0198,
+  "dur": 11.717,
+  "g": -18.02,
+  "tipo": "clique",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/animal-crossing-menu.mp3",
+  "origem": "Editing SFX/Animal Crossing Menu.mp3",
+  "todos": true
+ },
+ "anime-wow": {
+  "pico": 0.1686,
+  "dur": 3.818,
+  "g": -16.49,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/anime-wow.mp3",
+  "origem": "Editing SFX/Anime wow.mp3",
+  "todos": true
+ },
+ "apple-notification": {
+  "pico": 0.2841,
+  "dur": 0.785,
+  "g": -18.29,
+  "tipo": "enviar",
+  "papeis": [
+   "notificacao"
+  ],
+  "tag": "notificacao",
+  "arq": "sons/apple-notification.mp3",
+  "origem": "Editing SFX/Apple Notification.wav",
+  "todos": true
+ },
+ "arrow-sounds": {
+  "pico": 0.641,
+  "dur": 2.426,
+  "g": -19.8,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "whoosh",
+  "arq": "sons/arrow-sounds.mp3",
+  "origem": "Editing SFX/arrow sounds.mp3",
+  "todos": true
+ },
+ "ascending": {
+  "pico": 0.5861,
+  "dur": 3.08,
+  "g": -14.04,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/ascending.mp3",
+  "origem": "Editing SFX/Ascending sound effect.mp3",
+  "todos": true
+ },
+ "awww": {
+  "pico": 0.3224,
+  "dur": 1.618,
+  "g": -15.22,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/awww.mp3",
+  "origem": "Editing SFX/awww.mp3",
+  "todos": true
+ },
+ "ayeeee": {
+  "pico": 0.2532,
+  "dur": 1.006,
+  "g": -15.63,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/ayeeee.mp3",
+  "origem": "Editing SFX/ayeeee.mp3",
+  "todos": true
+ },
+ "beating": {
+  "pico": 0.0,
+  "dur": 12.0,
+  "g": -28.26,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/beating.mp3",
+  "origem": "Editing SFX/Beating.wav",
+  "todos": true
+ },
+ "big-bell": {
+  "pico": 0.0125,
+  "dur": 2.644,
+  "g": -16.49,
+  "tipo": "ting",
+  "papeis": [],
+  "tag": "ting",
+  "arq": "sons/big-bell.mp3",
+  "origem": "Editing SFX/Big Bell.mp3",
+  "todos": true
+ },
+ "boom": {
+  "pico": 0.1832,
+  "dur": 6.5,
+  "g": -18.49,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/boom.mp3",
+  "origem": "Editing SFX/Boom.wav",
+  "todos": true
+ },
+ "boom-big": {
+  "pico": 0.1275,
+  "dur": 4.117,
+  "g": -19.22,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/boom-big.mp3",
+  "origem": "Editing SFX/Boom Big.wav",
+  "todos": true
+ },
+ "boom-geomorphism-cinematic-trailer": {
+  "pico": 0.0891,
+  "dur": 12.0,
+  "g": -15.27,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/boom-geomorphism-cinematic-trailer.mp3",
+  "origem": "Editing SFX/boom-geomorphism-cinematic-trailer-sound-effects-123876 - 2024-06-08T224805.658.mp3",
+  "todos": true
+ },
+ "bottle-cork": {
+  "pico": 0.0264,
+  "dur": 0.192,
+  "g": -18.25,
+  "tipo": "pop",
+  "papeis": [
+   "entra"
+  ],
+  "tag": "entra",
+  "arq": "sons/bottle-cork.mp3",
+  "origem": "Editing SFX/bottle cork.mp3",
+  "todos": true
+ },
+ "build-up": {
+  "pico": 1.4004,
+  "dur": 1.671,
+  "g": -18.02,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/build-up.mp3",
+  "origem": "Editing SFX/BUILD-UP.mp3",
+  "todos": true
+ },
+ "camera": {
+  "pico": 0.0295,
+  "dur": 0.393,
+  "g": -13.09,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera.mp3",
+  "origem": "Editing SFX/camera-13695.mp3",
+  "todos": true
+ },
+ "camera-shot-flash-2": {
+  "pico": 0.2413,
+  "dur": 0.823,
+  "g": -17.63,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera-shot-flash-2.mp3",
+  "origem": "Editing SFX/camera shot flash 2.wav",
+  "todos": true
+ },
+ "camera-shot-flash-4": {
+  "pico": 0.2011,
+  "dur": 0.754,
+  "g": -14.74,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera-shot-flash-4.mp3",
+  "origem": "Editing SFX/camera shot flash 4.wav",
+  "todos": true
+ },
+ "camera-shutter": {
+  "pico": 0.043,
+  "dur": 0.521,
+  "g": -13.13,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera-shutter.mp3",
+  "origem": "Editing SFX/-camera-shutter - 2024-06-08T223950.120.wav",
+  "todos": true
+ },
+ "camera-shutter-2": {
+  "pico": 0.043,
+  "dur": 0.521,
+  "g": -13.13,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera-shutter-2.mp3",
+  "origem": "Editing SFX/camera shutter 2.mp3",
+  "todos": true
+ },
+ "camera-shutter-3": {
+  "pico": 0.5758,
+  "dur": 0.709,
+  "g": -11.27,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera-shutter-3.mp3",
+  "origem": "Editing SFX/camera-shutter-sound-effect.wav",
+  "todos": true
+ },
+ "camera-shutter-6305": {
+  "pico": 0.1073,
+  "dur": 0.314,
+  "g": -11.48,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/camera-shutter-6305.mp3",
+  "origem": "Editing SFX/camera-shutter-6305.mp3",
+  "todos": true
+ },
+ "cartoon-boing": {
+  "pico": 0.0175,
+  "dur": 1.742,
+  "g": -18.72,
+  "tipo": "pop",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/cartoon-boing.mp3",
+  "origem": "Editing SFX/cartoon boing.mp3",
+  "todos": true
+ },
+ "cartoon-boing-02": {
+  "pico": 0.0087,
+  "dur": 0.782,
+  "g": -20.55,
+  "tipo": "pop",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/cartoon-boing-02.mp3",
+  "origem": "Editing SFX/cartoon boing 02.mp3",
+  "todos": true
+ },
+ "cartoon-boing-gaming": {
+  "pico": 0.0176,
+  "dur": 0.276,
+  "g": -23.68,
+  "tipo": "pop",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/cartoon-boing-gaming.mp3",
+  "origem": "Editing SFX/cartoon boing gaming.mp3",
+  "todos": true
+ },
+ "cartoon-clock": {
+  "pico": 0.0322,
+  "dur": 0.602,
+  "g": -26.54,
+  "tipo": "contagem",
+  "papeis": [
+   "tempo"
+  ],
+  "tag": "tempo",
+  "arq": "sons/cartoon-clock.mp3",
+  "origem": "Editing SFX/cartoon clock.mp3",
+  "todos": true
+ },
+ "cartoon-spin": {
+  "pico": 0.1249,
+  "dur": 2.235,
+  "g": -20.32,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/cartoon-spin.mp3",
+  "origem": "Editing SFX/cartoon spin.mp3",
+  "todos": true
+ },
+ "cash-register-sound": {
+  "pico": 0.5538,
+  "dur": 1.333,
+  "g": -11.13,
+  "tipo": "ting",
+  "papeis": [
+   "dinheiro"
+  ],
+  "tag": "dinheiro",
+  "arq": "sons/cash-register-sound.mp3",
+  "origem": "Editing SFX/Cash Register Sound.mp3",
+  "todos": true
+ },
+ "cinematic-sounds": {
+  "pico": 0.0,
+  "dur": 12.0,
+  "g": -21.8,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/cinematic-sounds.mp3",
+  "origem": "Editing SFX/Cinematic Sounds.mp3",
+  "todos": true
+ },
+ "click": {
+  "pico": 0.0075,
+  "dur": 0.284,
+  "g": -17.44,
+  "tipo": "clique",
+  "papeis": [
+   "marca",
+   "botao"
+  ],
+  "tag": "marca",
+  "arq": "sons/click.mp3",
+  "origem": "Editing SFX/Click.mp3",
+  "todos": true
+ },
+ "click-subscribe": {
+  "pico": 0.5982,
+  "dur": 0.825,
+  "g": -14.31,
+  "tipo": "clique",
+  "papeis": [
+   "botao"
+  ],
+  "tag": "botao",
+  "arq": "sons/click-subscribe.mp3",
+  "origem": "Editing SFX/click subscribe.mp3",
+  "todos": true
+ },
+ "clock-tick": {
+  "pico": 0.5303,
+  "dur": 12.0,
+  "g": -21.15,
+  "tipo": "contagem",
+  "papeis": [
+   "tempo"
+  ],
+  "tag": "tempo",
+  "arq": "sons/clock-tick.mp3",
+  "origem": "Editing SFX/Clock Tick.mp3",
+  "todos": true
+ },
+ "clock-ticking": {
+  "pico": 0.4272,
+  "dur": 8.053,
+  "g": -17.55,
+  "tipo": "contagem",
+  "papeis": [
+   "tempo"
+  ],
+  "tag": "tempo",
+  "arq": "sons/clock-ticking.mp3",
+  "origem": "Editing SFX/Clock Ticking Sound Effect(MP3_160K).mp3",
+  "todos": true
+ },
+ "clock-ticking-fast": {
+  "pico": 0.6254,
+  "dur": 12.0,
+  "g": -19.92,
+  "tipo": "contagem",
+  "papeis": [
+   "tempo"
+  ],
+  "tag": "tempo",
+  "arq": "sons/clock-ticking-fast.mp3",
+  "origem": "Editing SFX/Clock ticking fast.mp3",
+  "todos": true
+ },
+ "correct": {
+  "pico": 0.0806,
+  "dur": 1.385,
+  "g": -16.11,
+  "tipo": "clique",
+  "papeis": [
+   "marca",
+   "acerto"
+  ],
+  "tag": "acerto",
+  "arq": "sons/correct.mp3",
+  "origem": "Editing SFX/correct sfx.mp3",
+  "todos": true
+ },
+ "crumpled-paper-sound-fx": {
+  "pico": 0.3131,
+  "dur": 2.041,
+  "g": -10.85,
+  "tipo": "papel",
+  "papeis": [],
+  "tag": "papel",
+  "arq": "sons/crumpled-paper-sound-fx.mp3",
+  "origem": "Editing SFX/crumpled paper sound fx.mp3",
+  "todos": true
+ },
+ "dark-drop": {
+  "pico": 0.5194,
+  "dur": 10.755,
+  "g": -19.37,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/dark-drop.mp3",
+  "origem": "Editing SFX/Dark Drop.wav",
+  "todos": true
+ },
+ "data-loading": {
+  "pico": 0.0,
+  "dur": 12.0,
+  "g": -22.66,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/data-loading.mp3",
+  "origem": "Editing SFX/Data Loading.mp3",
+  "todos": true
+ },
+ "data-transfer": {
+  "pico": 0.0,
+  "dur": 1.492,
+  "g": -20.21,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/data-transfer.mp3",
+  "origem": "Editing SFX/Data Transfer.wav",
+  "todos": true
+ },
+ "dial-up": {
+  "pico": 0.0,
+  "dur": 2.791,
+  "g": -19.23,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/dial-up.mp3",
+  "origem": "Editing SFX/Dial-up.wav",
+  "todos": true
+ },
+ "digital-counting": {
+  "pico": 0.0923,
+  "dur": 6.402,
+  "g": -23.95,
+  "tipo": "contagem",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/digital-counting.mp3",
+  "origem": "Editing SFX/Digital counting.mp3",
+  "todos": true
+ },
+ "ding-2": {
+  "pico": 0.01,
+  "dur": 0.466,
+  "g": -12.32,
+  "tipo": "ting",
+  "papeis": [
+   "brilho"
+  ],
+  "tag": "brilho",
+  "arq": "sons/ding-2.mp3",
+  "origem": "Editing SFX/Ding 2.mp3",
+  "todos": true
+ },
+ "disc-read": {
+  "pico": 0.5639,
+  "dur": 1.576,
+  "g": -12.72,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/disc-read.mp3",
+  "origem": "Editing SFX/Disc Read.wav",
+  "todos": true
+ },
+ "disconnected": {
+  "pico": 0.2891,
+  "dur": 2.353,
+  "g": -18.72,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "erro",
+  "arq": "sons/disconnected.mp3",
+  "origem": "Editing SFX/Disconnected.wav",
+  "todos": true
+ },
+ "discord-join": {
+  "pico": 0.0129,
+  "dur": 1.002,
+  "g": -17.42,
+  "tipo": "enviar",
+  "papeis": [
+   "notificacao"
+  ],
+  "tag": "notificacao",
+  "arq": "sons/discord-join.mp3",
+  "origem": "Editing SFX/Discord_Join.mp3",
+  "todos": true
+ },
+ "discord-leave": {
+  "pico": 0.0128,
+  "dur": 0.775,
+  "g": -18.18,
+  "tipo": "enviar",
+  "papeis": [],
+  "tag": "liga-desliga",
+  "arq": "sons/discord-leave.mp3",
+  "origem": "Editing SFX/Discord_Leave.mp3",
+  "todos": true
+ },
+ "display-digits-1": {
+  "pico": 1.3611,
+  "dur": 1.984,
+  "g": -26.98,
+  "tipo": "contagem",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/display-digits-1.mp3",
+  "origem": "Editing SFX/Display Digits 1.wav",
+  "todos": true
+ },
+ "display-digits-2": {
+  "pico": 1.1873,
+  "dur": 2.094,
+  "g": -20.22,
+  "tipo": "contagem",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/display-digits-2.mp3",
+  "origem": "Editing SFX/Display Digits 2.wav",
+  "todos": true
+ },
+ "display-digits-3": {
+  "pico": 1.217,
+  "dur": 2.036,
+  "g": -24.74,
+  "tipo": "contagem",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/display-digits-3.mp3",
+  "origem": "Editing SFX/Display Digits 3.wav",
+  "todos": true
+ },
+ "display-digits-4": {
+  "pico": 0.9591,
+  "dur": 2.11,
+  "g": -24.01,
+  "tipo": "contagem",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/display-digits-4.mp3",
+  "origem": "Editing SFX/Display Digits 4.wav",
+  "todos": true
+ },
+ "download": {
+  "pico": 0.294,
+  "dur": 2.308,
+  "g": -16.27,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/download.mp3",
+  "origem": "Editing SFX/Download.wav",
+  "todos": true
+ },
+ "drop-disto-sub-1": {
+  "pico": 0.2249,
+  "dur": 3.941,
+  "g": -23.13,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/drop-disto-sub-1.mp3",
+  "origem": "Editing SFX/Drop Disto Sub 1.wav",
+  "todos": true
+ },
+ "drum-roll": {
+  "pico": 0.6135,
+  "dur": 3.803,
+  "g": -20.35,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/drum-roll.mp3",
+  "origem": "Editing SFX/Drum Roll.wav",
+  "todos": true
+ },
+ "dun-dun-dunnn": {
+  "pico": 0.4852,
+  "dur": 3.755,
+  "g": -14.4,
+  "tipo": "impacto",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/dun-dun-dunnn.mp3",
+  "origem": "Editing SFX/dun dun dunnn.mp3",
+  "todos": true
+ },
+ "ending": {
+  "pico": 0.0305,
+  "dur": 8.366,
+  "g": -15.64,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "cinema",
+  "arq": "sons/ending.mp3",
+  "origem": "Editing SFX/Ending.mp3",
+  "todos": true
+ },
+ "epic-choir-suspense": {
+  "pico": 0.0001,
+  "dur": 2.692,
+  "g": -21.03,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/epic-choir-suspense.mp3",
+  "origem": "Editing SFX/Epic Choir Suspense.mp3",
+  "todos": true
+ },
+ "erased-data": {
+  "pico": 1.1267,
+  "dur": 1.386,
+  "g": -11.59,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "erro",
+  "arq": "sons/erased-data.mp3",
+  "origem": "Editing SFX/Erased Data.wav",
+  "todos": true
+ },
+ "evolve-boom-brass-d": {
+  "pico": 0.4746,
+  "dur": 4.831,
+  "g": -18.22,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/evolve-boom-brass-d.mp3",
+  "origem": "Editing SFX/Evolve_Boom Brass D.wav",
+  "todos": true
+ },
+ "evolve-boom-feedback-e": {
+  "pico": 0.2967,
+  "dur": 7.587,
+  "g": -15.8,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/evolve-boom-feedback-e.mp3",
+  "origem": "Editing SFX/Evolve_Boom Feedback E.wav",
+  "todos": true
+ },
+ "evolve-boom-hint-of-metal": {
+  "pico": 0.2524,
+  "dur": 4.263,
+  "g": -15.55,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/evolve-boom-hint-of-metal.mp3",
+  "origem": "Editing SFX/Evolve_Boom Hint of Metal.wav",
+  "todos": true
+ },
+ "evolve-boom-shot": {
+  "pico": 0.3033,
+  "dur": 5.161,
+  "g": -17.03,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/evolve-boom-shot.mp3",
+  "origem": "Editing SFX/Evolve_Boom Shot.wav",
+  "todos": true
+ },
+ "evolve-brassy-drop": {
+  "pico": 0.5818,
+  "dur": 12.0,
+  "g": -15.59,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/evolve-brassy-drop.mp3",
+  "origem": "Editing SFX/Evolve_Brassy Drop.wav",
+  "todos": true
+ },
+ "evolve-brassy-swell": {
+  "pico": 1.4971,
+  "dur": 9.47,
+  "g": -20.03,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/evolve-brassy-swell.mp3",
+  "origem": "Editing SFX/Evolve_Brassy Swell.wav",
+  "todos": true
+ },
+ "evolve-brassy-swell-2": {
+  "pico": 1.4971,
+  "dur": 9.47,
+  "g": -20.03,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/evolve-brassy-swell-2.mp3",
+  "origem": "Editing SFX/Evolve Brassy Swell.wav",
+  "todos": true
+ },
+ "evolve-riser-robo-drums": {
+  "pico": 1.4222,
+  "dur": 9.486,
+  "g": -18.86,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/evolve-riser-robo-drums.mp3",
+  "origem": "Editing SFX/Evolve_Riser Robo Drums.wav",
+  "todos": true
+ },
+ "fart": {
+  "pico": 0.0861,
+  "dur": 0.282,
+  "g": -22.91,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/fart.mp3",
+  "origem": "Editing SFX/fart.mp3",
+  "todos": true
+ },
+ "fast-forward": {
+  "pico": 0.6897,
+  "dur": 1.984,
+  "g": -17.44,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "tempo",
+  "arq": "sons/fast-forward.mp3",
+  "origem": "Editing SFX/Fast Forward.wav",
+  "todos": true
+ },
+ "fast-whoosh": {
+  "pico": 1.1123,
+  "dur": 1.823,
+  "g": -19.07,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/fast-whoosh.mp3",
+  "origem": "Editing SFX/Fast Whoosh Sound Effect.mp3",
+  "todos": true
+ },
+ "fast-whoosh-2": {
+  "pico": 0.4287,
+  "dur": 1.021,
+  "g": -17.63,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/fast-whoosh-2.mp3",
+  "origem": "Editing SFX/fast-whoosh 2.mp3",
+  "todos": true
+ },
+ "fbi-open-up": {
+  "pico": 0.0431,
+  "dur": 1.952,
+  "g": -17.87,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/fbi-open-up.mp3",
+  "origem": "Editing SFX/FBI Open Up.mp3",
+  "todos": true
+ },
+ "futuristic-metal-keyboard": {
+  "pico": 0.4695,
+  "dur": 0.85,
+  "g": -24.4,
+  "tipo": "tecla",
+  "papeis": [],
+  "tag": "tecla",
+  "arq": "sons/futuristic-metal-keyboard.mp3",
+  "origem": "Editing SFX/futuristic metal keyboard .wav",
+  "todos": true
+ },
+ "game-menu-select": {
+  "pico": 0.1156,
+  "dur": 0.522,
+  "g": -16.09,
+  "tipo": "pop",
+  "papeis": [
+   "entra",
+   "marca"
+  ],
+  "tag": "entra",
+  "arq": "sons/game-menu-select.mp3",
+  "origem": "Editing SFX/Game Menu Select Sound Effect.mp3",
+  "todos": true
+ },
+ "gears-turning-sound": {
+  "pico": 0.0,
+  "dur": 8.402,
+  "g": -19.46,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/gears-turning-sound.mp3",
+  "origem": "Editing SFX/GEARS TURNING SOUND.mp3",
+  "todos": true
+ },
+ "glitch": {
+  "pico": 0.2889,
+  "dur": 1.791,
+  "g": -17.7,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch.mp3",
+  "origem": "Editing SFX/Glitch Sound Effect.mp3",
+  "todos": true
+ },
+ "glitch-2": {
+  "pico": 0.0823,
+  "dur": 0.903,
+  "g": -31.66,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-2.mp3",
+  "origem": "Editing SFX/Glitch 2.wav",
+  "todos": true
+ },
+ "glitch-3": {
+  "pico": 1.1965,
+  "dur": 1.385,
+  "g": -30.38,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-3.mp3",
+  "origem": "Editing SFX/Glitch.wav",
+  "todos": true
+ },
+ "glitch-4": {
+  "pico": 0.6186,
+  "dur": 1.71,
+  "g": -29.03,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-4.mp3",
+  "origem": "Editing SFX/Glitch 4.wav",
+  "todos": true
+ },
+ "glitch-5": {
+  "pico": 0.5144,
+  "dur": 1.515,
+  "g": -29.7,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-5.mp3",
+  "origem": "Editing SFX/Glitch 5.wav",
+  "todos": true
+ },
+ "glitch-6": {
+  "pico": 0.4299,
+  "dur": 1.309,
+  "g": -27.13,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-6.mp3",
+  "origem": "Editing SFX/Glitch 6.wav",
+  "todos": true
+ },
+ "glitch-7": {
+  "pico": 0.7003,
+  "dur": 1.835,
+  "g": -25.83,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-7.mp3",
+  "origem": "Editing SFX/Glitch 7.wav",
+  "todos": true
+ },
+ "glitch-8": {
+  "pico": 0.2646,
+  "dur": 1.55,
+  "g": -21.92,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-8.mp3",
+  "origem": "Editing SFX/Glitch 8.wav",
+  "todos": true
+ },
+ "glitch-best": {
+  "pico": 0.1253,
+  "dur": 1.236,
+  "g": -13.36,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/glitch-best.mp3",
+  "origem": "Editing SFX/Glitch Best.mp3",
+  "todos": true
+ },
+ "goat-scream": {
+  "pico": 0.7055,
+  "dur": 2.083,
+  "g": -18.19,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/goat-scream.mp3",
+  "origem": "Editing SFX/Goat Scream.mp3",
+  "todos": true
+ },
+ "good-idea": {
+  "pico": 0.3554,
+  "dur": 2.386,
+  "g": -17.87,
+  "tipo": "ting",
+  "papeis": [
+   "ideia"
+  ],
+  "tag": "acerto",
+  "arq": "sons/good-idea.mp3",
+  "origem": "Editing SFX/good-idea.mp3",
+  "todos": true
+ },
+ "grand-hit-a": {
+  "pico": 0.095,
+  "dur": 4.969,
+  "g": -17.81,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/grand-hit-a.mp3",
+  "origem": "Editing SFX/Grand Hit A.wav",
+  "todos": true
+ },
+ "grand-hit-b": {
+  "pico": 0.3337,
+  "dur": 5.129,
+  "g": -17.68,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/grand-hit-b.mp3",
+  "origem": "Editing SFX/Grand Hit B.wav.wav",
+  "todos": true
+ },
+ "hacking": {
+  "pico": 0.8603,
+  "dur": 10.243,
+  "g": -16.66,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/hacking.mp3",
+  "origem": "Editing SFX/Hacking Sound Effect .MP3 (MOST VIEWED VIDEO).mp3",
+  "todos": true
+ },
+ "heart-beat": {
+  "pico": 0.0,
+  "dur": 5.059,
+  "g": -24.1,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/heart-beat.mp3",
+  "origem": "Editing SFX/heart beat.mp3",
+  "todos": true
+ },
+ "heavenly-music": {
+  "pico": 0.0,
+  "dur": 12.0,
+  "g": -21.83,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "cinema",
+  "arq": "sons/heavenly-music.mp3",
+  "origem": "Editing SFX/Heavenly Music.mp3",
+  "todos": true
+ },
+ "heavy-object-hit-and-body-thud": {
+  "pico": 0.0821,
+  "dur": 1.092,
+  "g": -20.18,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/heavy-object-hit-and-body-thud.mp3",
+  "origem": "Editing SFX/Heavy object Hit and body thud sound effect.mp3",
+  "todos": true
+ },
+ "hit-1": {
+  "pico": 0.57,
+  "dur": 5.356,
+  "g": -17.81,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/hit-1.mp3",
+  "origem": "Editing SFX/Hit 1.mp3",
+  "todos": true
+ },
+ "hmmm": {
+  "pico": 0.0993,
+  "dur": 0.755,
+  "g": -21.9,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/hmmm.mp3",
+  "origem": "Editing SFX/hmmm.mp3",
+  "todos": true
+ },
+ "horns": {
+  "pico": 0.3706,
+  "dur": 2.942,
+  "g": -19.56,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "festa",
+  "arq": "sons/horns.mp3",
+  "origem": "Editing SFX/horns.mp3",
+  "todos": true
+ },
+ "illuminati": {
+  "pico": 0.0819,
+  "dur": 7.585,
+  "g": -15.3,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "cinema",
+  "arq": "sons/illuminati.mp3",
+  "origem": "Editing SFX/illuminati.mp3",
+  "todos": true
+ },
+ "inception-fog-horn": {
+  "pico": 0.1624,
+  "dur": 5.722,
+  "g": -19.91,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "cinema",
+  "arq": "sons/inception-fog-horn.mp3",
+  "origem": "Editing SFX/inception fog horn.mp3",
+  "todos": true
+ },
+ "incoming-crash": {
+  "pico": 0.501,
+  "dur": 12.0,
+  "g": -16.97,
+  "tipo": "impacto",
+  "papeis": [],
+  "tag": "impacto",
+  "arq": "sons/incoming-crash.mp3",
+  "origem": "Editing SFX/Incoming Crash.wav",
+  "todos": true
+ },
+ "intermodulation": {
+  "pico": 0.8383,
+  "dur": 4.276,
+  "g": -17.85,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/intermodulation.mp3",
+  "origem": "Editing SFX/Intermodulation.wav",
+  "todos": true
+ },
+ "iphone-hang-up-facetime": {
+  "pico": 0.19,
+  "dur": 0.893,
+  "g": -17.41,
+  "tipo": "enviar",
+  "papeis": [],
+  "tag": "liga-desliga",
+  "arq": "sons/iphone-hang-up-facetime.mp3",
+  "origem": "Editing SFX/IPhone_Hang_Up_Facetime_Sound_Effect(256k).mp3",
+  "todos": true
+ },
+ "iphone-receive": {
+  "pico": 0.2819,
+  "dur": 0.73,
+  "g": -19.63,
+  "tipo": "enviar",
+  "papeis": [
+   "notificacao"
+  ],
+  "tag": "notificacao",
+  "arq": "sons/iphone-receive.mp3",
+  "origem": "Editing SFX/Iphone Receive.wav",
+  "todos": true
+ },
+ "jump-swish": {
+  "pico": 0.3508,
+  "dur": 0.85,
+  "g": -22.29,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/jump-swish.mp3",
+  "origem": "Editing SFX/ES_Jump Swish - SFX Producer.mp3",
+  "todos": true
+ },
+ "keyboard-press": {
+  "pico": 0.055,
+  "dur": 0.284,
+  "g": -19.59,
+  "tipo": "tecla",
+  "papeis": [
+   "tecla"
+  ],
+  "tag": "tecla",
+  "arq": "sons/keyboard-press.mp3",
+  "origem": "Editing SFX/keyboard press.mp3",
+  "todos": true
+ },
+ "kids-cheering": {
+  "pico": 0.7368,
+  "dur": 4.139,
+  "g": -16.05,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "festa",
+  "arq": "sons/kids-cheering.mp3",
+  "origem": "Editing SFX/Kids Cheering.mp3",
+  "todos": true
+ },
+ "laughing-meme": {
+  "pico": 0.9002,
+  "dur": 6.691,
+  "g": -18.08,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/laughing-meme.mp3",
+  "origem": "Editing SFX/laughing_meme_sound_effect(256k).mp3",
+  "todos": true
+ },
+ "lens-flare-transition": {
+  "pico": 0.2951,
+  "dur": 0.753,
+  "g": -10.72,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/lens-flare-transition.mp3",
+  "origem": "Editing SFX/Lens flare transition sound effect.mp3",
+  "todos": true
+ },
+ "line-break": {
+  "pico": 0.9553,
+  "dur": 2.583,
+  "g": -14.6,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/line-break.mp3",
+  "origem": "Editing SFX/Line Break.wav",
+  "todos": true
+ },
+ "lit": {
+  "pico": 0.0186,
+  "dur": 1.599,
+  "g": -17.27,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "festa",
+  "arq": "sons/lit.mp3",
+  "origem": "Editing SFX/lit.mp3",
+  "todos": true
+ },
+ "look-at-this-dude-laugh": {
+  "pico": 0.0848,
+  "dur": 4.362,
+  "g": -19.97,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/look-at-this-dude-laugh.mp3",
+  "origem": "Editing SFX/look at this dude laugh.mp3",
+  "todos": true
+ },
+ "low-quick": {
+  "pico": 0.5651,
+  "dur": 3.115,
+  "g": -14.97,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/low-quick.mp3",
+  "origem": "Editing SFX/Low Quick.wav",
+  "todos": true
+ },
+ "mario-coin-sound": {
+  "pico": 0.0618,
+  "dur": 1.021,
+  "g": -22.43,
+  "tipo": "ting",
+  "papeis": [
+   "dinheiro"
+  ],
+  "tag": "dinheiro",
+  "arq": "sons/mario-coin-sound.mp3",
+  "origem": "Editing SFX/Mario Coin Sound - Sound Effect (HD).mp3",
+  "todos": true
+ },
+ "mario-jump": {
+  "pico": 0.0737,
+  "dur": 0.71,
+  "g": -16.56,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/mario-jump.mp3",
+  "origem": "Editing SFX/Mario Jump.mp3",
+  "todos": true
+ },
+ "message-sound": {
+  "pico": 0.1721,
+  "dur": 0.815,
+  "g": -15.77,
+  "tipo": "enviar",
+  "papeis": [
+   "notificacao"
+  ],
+  "tag": "notificacao",
+  "arq": "sons/message-sound.mp3",
+  "origem": "Editing SFX/Message sound.mp3",
+  "todos": true
+ },
+ "metal-gear-solid": {
+  "pico": 0.657,
+  "dur": 2.031,
+  "g": -17.71,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "cinema",
+  "arq": "sons/metal-gear-solid.mp3",
+  "origem": "Editing SFX/metal gear solid.mp3",
+  "todos": true
+ },
+ "metal-slam": {
+  "pico": 0.1816,
+  "dur": 6.394,
+  "g": -16.93,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/metal-slam.mp3",
+  "origem": "Editing SFX/Metal Slam.wav",
+  "todos": true
+ },
+ "microsoft-windows-xp-error": {
+  "pico": 0.2849,
+  "dur": 0.995,
+  "g": -21.84,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "erro",
+  "arq": "sons/microsoft-windows-xp-error.mp3",
+  "origem": "Editing SFX/Microsoft Windows XP Error.mp3",
+  "todos": true
+ },
+ "mouse-click": {
+  "pico": 0.0226,
+  "dur": 0.251,
+  "g": -13.06,
+  "tipo": "clique",
+  "papeis": [
+   "marca"
+  ],
+  "tag": "marca",
+  "arq": "sons/mouse-click.mp3",
+  "origem": "Editing SFX/Mouse Click Sound Effect.mp3",
+  "todos": true
+ },
+ "mouse-click-2": {
+  "pico": 0.0233,
+  "dur": 0.302,
+  "g": -17.22,
+  "tipo": "clique",
+  "papeis": [
+   "marca"
+  ],
+  "tag": "marca",
+  "arq": "sons/mouse-click-2.mp3",
+  "origem": "Editing SFX/mouse click 2.mp3",
+  "todos": true
+ },
+ "mouse-click-3": {
+  "pico": 0.1183,
+  "dur": 0.247,
+  "g": -15.58,
+  "tipo": "clique",
+  "papeis": [
+   "marca",
+   "botao"
+  ],
+  "tag": "marca",
+  "arq": "sons/mouse-click-3.mp3",
+  "origem": "Editing SFX/Mouse Click.wav",
+  "todos": true
+ },
+ "msystery": {
+  "pico": 0.0,
+  "dur": 1.705,
+  "g": -29.69,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/msystery.mp3",
+  "origem": "Editing SFX/msystery.mp3",
+  "todos": true
+ },
+ "music-pankaj-tripathi-music": {
+  "pico": 0.5917,
+  "dur": 10.212,
+  "g": -22.02,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/music-pankaj-tripathi-music.mp3",
+  "origem": "Editing SFX/Music Meme Template - Pankaj Tripathi Music -  Full HD.mp3",
+  "todos": true
+ },
+ "nana-patekar-crying": {
+  "pico": 0.6274,
+  "dur": 8.707,
+  "g": -19.82,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/nana-patekar-crying.mp3",
+  "origem": "Editing SFX/Nana patekar crying Meme Template - Trending Meme Templates Crying Scene.mp3",
+  "todos": true
+ },
+ "nani-sound": {
+  "pico": 0.1416,
+  "dur": 1.485,
+  "g": -18.88,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/nani-sound.mp3",
+  "origem": "Editing SFX/Nani Sound.mp3",
+  "todos": true
+ },
+ "network-connect": {
+  "pico": 0.354,
+  "dur": 1.719,
+  "g": -17.92,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/network-connect.mp3",
+  "origem": "Editing SFX/Network Connect.wav",
+  "todos": true
+ },
+ "oh-shit": {
+  "pico": 0.4263,
+  "dur": 2.54,
+  "g": -13.65,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/oh-shit.mp3",
+  "origem": "Editing SFX/OH SHIT! Sound Effect.mp3",
+  "todos": true
+ },
+ "ohhhh": {
+  "pico": 1.0241,
+  "dur": 5.207,
+  "g": -21.76,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/ohhhh.mp3",
+  "origem": "Editing SFX/ohhhh.mp3",
+  "todos": true
+ },
+ "paper": {
+  "pico": 1.1198,
+  "dur": 10.411,
+  "g": -12.46,
+  "tipo": "papel",
+  "papeis": [],
+  "tag": "papel",
+  "arq": "sons/paper.mp3",
+  "origem": "Editing SFX/Paper Sound Effects.mp3",
+  "todos": true
+ },
+ "paper-flip": {
+  "pico": 0.4145,
+  "dur": 0.744,
+  "g": -11.51,
+  "tipo": "papel",
+  "papeis": [],
+  "tag": "papel",
+  "arq": "sons/paper-flip.mp3",
+  "origem": "Editing SFX/Paper Flip Sound Effect.mp3",
+  "todos": true
+ },
+ "paper-ripping": {
+  "pico": 0.0918,
+  "dur": 0.628,
+  "g": -12.66,
+  "tipo": "papel",
+  "papeis": [],
+  "tag": "papel",
+  "arq": "sons/paper-ripping.mp3",
+  "origem": "Editing SFX/Paper Ripping.mp3",
+  "todos": true
+ },
+ "paper-slide": {
+  "pico": 0.1679,
+  "dur": 0.739,
+  "g": -17.71,
+  "tipo": "papel",
+  "papeis": [],
+  "tag": "papel",
+  "arq": "sons/paper-slide.mp3",
+  "origem": "Editing SFX/Paper Slide.wav",
+  "todos": true
+ },
+ "party-horn": {
+  "pico": 0.0814,
+  "dur": 0.903,
+  "g": -18.49,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "festa",
+  "arq": "sons/party-horn.mp3",
+  "origem": "Editing SFX/party horn.mp3",
+  "todos": true
+ },
+ "piche-dekho": {
+  "pico": 0.6288,
+  "dur": 7.416,
+  "g": -17.49,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/piche-dekho.mp3",
+  "origem": "Editing SFX/piche dekho.mp3",
+  "todos": true
+ },
+ "pop": {
+  "pico": 0.0115,
+  "dur": 0.177,
+  "g": -18.57,
+  "tipo": "pop",
+  "papeis": [
+   "entra",
+   "marca"
+  ],
+  "tag": "entra",
+  "arq": "sons/pop.mp3",
+  "origem": "Editing SFX/Pop.mp3",
+  "todos": true
+ },
+ "pop-2": {
+  "pico": 0.0366,
+  "dur": 0.368,
+  "g": -19.55,
+  "tipo": "pop",
+  "papeis": [
+   "entra"
+  ],
+  "tag": "entra",
+  "arq": "sons/pop-2.mp3",
+  "origem": "Editing SFX/Pop sound effect.mp3",
+  "todos": true
+ },
+ "pop-bubble": {
+  "pico": 0.0091,
+  "dur": 0.272,
+  "g": -22.36,
+  "tipo": "pop",
+  "papeis": [
+   "entra",
+   "abre"
+  ],
+  "tag": "entra",
+  "arq": "sons/pop-bubble.mp3",
+  "origem": "Editing SFX/Pop Bubble Sound Effect.mp3",
+  "todos": true
+ },
+ "pop-up": {
+  "pico": 0.011,
+  "dur": 0.176,
+  "g": -18.02,
+  "tipo": "pop",
+  "papeis": [
+   "entra",
+   "abre"
+  ],
+  "tag": "entra",
+  "arq": "sons/pop-up.mp3",
+  "origem": "Editing SFX/Pop up Sound effect ( 256kbps cbr ).mp3",
+  "todos": true
+ },
+ "portal-hop": {
+  "pico": 0.8365,
+  "dur": 1.407,
+  "g": -13.19,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "whoosh",
+  "arq": "sons/portal-hop.mp3",
+  "origem": "Editing SFX/Portal Hop.wav",
+  "todos": true
+ },
+ "processing": {
+  "pico": 0.0,
+  "dur": 1.071,
+  "g": -17.32,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "digital",
+  "arq": "sons/processing.mp3",
+  "origem": "Editing SFX/Processing.wav",
+  "todos": true
+ },
+ "projector-spinning-1444": {
+  "pico": 0.0,
+  "dur": 12.0,
+  "g": -11.02,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "tempo",
+  "arq": "sons/projector-spinning-1444.mp3",
+  "origem": "Editing SFX/projector-spinning-1444.wav",
+  "todos": true
+ },
+ "punch": {
+  "pico": 0.0687,
+  "dur": 0.674,
+  "g": -20.31,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/punch.mp3",
+  "origem": "Editing SFX/punch.mp3",
+  "todos": true
+ },
+ "re-naaaa-long-one": {
+  "pico": 0.6474,
+  "dur": 12.0,
+  "g": -19.21,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/re-naaaa-long-one.mp3",
+  "origem": "Editing SFX/re naaaa long one.mp3",
+  "todos": true
+ },
+ "restart-switch": {
+  "pico": 0.065,
+  "dur": 0.73,
+  "g": -17.54,
+  "tipo": "clique",
+  "papeis": [],
+  "tag": "liga-desliga",
+  "arq": "sons/restart-switch.mp3",
+  "origem": "Editing SFX/Restart Switch.wav",
+  "todos": true
+ },
+ "rewind": {
+  "pico": 0.8438,
+  "dur": 2.614,
+  "g": -17.53,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "tempo",
+  "arq": "sons/rewind.mp3",
+  "origem": "Editing SFX/Rewind.mp3",
+  "todos": true
+ },
+ "rewinding": {
+  "pico": 0.6128,
+  "dur": 2.257,
+  "g": -14.17,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "tempo",
+  "arq": "sons/rewinding.mp3",
+  "origem": "Editing SFX/Rewinding.wav",
+  "todos": true
+ },
+ "rf-switcher": {
+  "pico": 0.098,
+  "dur": 1.794,
+  "g": -11.74,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/rf-switcher.mp3",
+  "origem": "Editing SFX/RF Switcher.wav",
+  "todos": true
+ },
+ "riser-suction-5": {
+  "pico": 1.4757,
+  "dur": 2.502,
+  "g": -16.5,
+  "tipo": "subida",
+  "papeis": [],
+  "tag": "subida",
+  "arq": "sons/riser-suction-5.mp3",
+  "origem": "Editing SFX/ES_Riser Suction 5 - SFX Producer.mp3",
+  "todos": true
+ },
+ "rubber-duck-2": {
+  "pico": 0.2254,
+  "dur": 1.051,
+  "g": -18.57,
+  "tipo": "pop",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/rubber-duck-2.mp3",
+  "origem": "Editing SFX/Rubber Duck 2.mp3",
+  "todos": true
+ },
+ "sehenai-2": {
+  "pico": 0.264,
+  "dur": 2.308,
+  "g": -15.41,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/sehenai-2.mp3",
+  "origem": "Editing SFX/sehenai 2.mp3",
+  "todos": true
+ },
+ "sehnai-1": {
+  "pico": 0.5155,
+  "dur": 3.824,
+  "g": -16.59,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/sehnai-1.mp3",
+  "origem": "Editing SFX/Sehnai 1.mp3",
+  "todos": true
+ },
+ "shehnai-3": {
+  "pico": 1.2373,
+  "dur": 11.521,
+  "g": -16.77,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/shehnai-3.mp3",
+  "origem": "Editing SFX/Shehnai 3.mp3",
+  "todos": true
+ },
+ "shehnai-4": {
+  "pico": 0.3693,
+  "dur": 10.524,
+  "g": -17.61,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/shehnai-4.mp3",
+  "origem": "Editing SFX/Shehnai 4.mp3",
+  "todos": true
+ },
+ "short-whoosh": {
+  "pico": 0.3452,
+  "dur": 0.987,
+  "g": -19.52,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/short-whoosh.mp3",
+  "origem": "Editing SFX/Short Whoosh.mp3",
+  "todos": true
+ },
+ "shutter-click": {
+  "pico": 0.1731,
+  "dur": 0.677,
+  "g": -14.37,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/shutter-click.mp3",
+  "origem": "Editing SFX/Shutter Click sound effect no copyright.mp3",
+  "todos": true
+ },
+ "shutter-click-2": {
+  "pico": 0.174,
+  "dur": 0.663,
+  "g": -14.1,
+  "tipo": "obturador",
+  "papeis": [
+   "foto"
+  ],
+  "tag": "foto",
+  "arq": "sons/shutter-click-2.mp3",
+  "origem": "Editing SFX/Shutter Click sound effect (no copyright ).mp3",
+  "todos": true
+ },
+ "slap": {
+  "pico": 0.1072,
+  "dur": 0.59,
+  "g": -21.95,
+  "tipo": "impacto",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/slap.mp3",
+  "origem": "Editing SFX/slap.mp3",
+  "todos": true
+ },
+ "sneaky-snitch": {
+  "pico": 0.0,
+  "dur": 12.0,
+  "g": -20.55,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/sneaky-snitch.mp3",
+  "origem": "Editing SFX/sneaky snitch.mp3",
+  "todos": true
+ },
+ "struck-down": {
+  "pico": 0.297,
+  "dur": 2.973,
+  "g": -19.12,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/struck-down.mp3",
+  "origem": "Editing SFX/Struck Down.wav",
+  "todos": true
+ },
+ "subscribe-bell-sound": {
+  "pico": 0.6242,
+  "dur": 4.95,
+  "g": -18.65,
+  "tipo": "ting",
+  "papeis": [
+   "brilho"
+  ],
+  "tag": "brilho",
+  "arq": "sons/subscribe-bell-sound.mp3",
+  "origem": "Editing SFX/subscribe bell sound.mp3",
+  "todos": true
+ },
+ "subsonic-a": {
+  "pico": 0.1134,
+  "dur": 5.697,
+  "g": -18.82,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/subsonic-a.mp3",
+  "origem": "Editing SFX/Subsonic A.wav",
+  "todos": true
+ },
+ "suction-pop-5": {
+  "pico": 0.0635,
+  "dur": 0.472,
+  "g": -21.15,
+  "tipo": "pop",
+  "papeis": [
+   "entra",
+   "botao"
+  ],
+  "tag": "entra",
+  "arq": "sons/suction-pop-5.mp3",
+  "origem": "Editing SFX/ES_Suction Pop 5 - SFX Producer.mp3",
+  "todos": true
+ },
+ "sudden-suspense": {
+  "pico": 0.0,
+  "dur": 1.061,
+  "g": -22.16,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/sudden-suspense.mp3",
+  "origem": "Editing SFX/sudden suspense.mp3",
+  "todos": true
+ },
+ "suspense-01": {
+  "pico": 0.0,
+  "dur": 6.902,
+  "g": -22.71,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/suspense-01.mp3",
+  "origem": "Editing SFX/suspense 01.mp3",
+  "todos": true
+ },
+ "suspense-02": {
+  "pico": 0.0,
+  "dur": 3.308,
+  "g": -23.27,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/suspense-02.mp3",
+  "origem": "Editing SFX/suspense 02.mp3",
+  "todos": true
+ },
+ "suspense-03": {
+  "pico": 0.0,
+  "dur": 3.097,
+  "g": -20.04,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/suspense-03.mp3",
+  "origem": "Editing SFX/suspense 03.mp3",
+  "todos": true
+ },
+ "suspense-04": {
+  "pico": 0.0,
+  "dur": 1.797,
+  "g": -19.4,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/suspense-04.mp3",
+  "origem": "Editing SFX/suspense 04.mp3",
+  "todos": true
+ },
+ "suspense-05": {
+  "pico": 0.0,
+  "dur": 1.485,
+  "g": -22.22,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/suspense-05.mp3",
+  "origem": "Editing SFX/suspense 05.mp3",
+  "todos": true
+ },
+ "suspense-06": {
+  "pico": 0.0,
+  "dur": 1.081,
+  "g": -22.41,
+  "tipo": "ambiente",
+  "papeis": [],
+  "tag": "suspense",
+  "arq": "sons/suspense-06.mp3",
+  "origem": "Editing SFX/suspense 06.mp3",
+  "todos": true
+ },
+ "swing-a": {
+  "pico": 0.2025,
+  "dur": 0.646,
+  "g": -15.35,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swing-a.mp3",
+  "origem": "Editing SFX/Swing A.wav",
+  "todos": true
+ },
+ "swipes": {
+  "pico": 1.3899,
+  "dur": 9.202,
+  "g": -19.52,
+  "tipo": "whoosh",
+  "papeis": [],
+  "tag": "whoosh",
+  "arq": "sons/swipes.mp3",
+  "origem": "Editing SFX/swipes.mp3",
+  "todos": true
+ },
+ "swoosh-01": {
+  "pico": 0.2818,
+  "dur": 2.741,
+  "g": -17.41,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swoosh-01.mp3",
+  "origem": "Editing SFX/swoosh 01.mp3",
+  "todos": true
+ },
+ "swoosh-02": {
+  "pico": 0.1695,
+  "dur": 0.569,
+  "g": -17.64,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swoosh-02.mp3",
+  "origem": "Editing SFX/swoosh 02.mp3",
+  "todos": true
+ },
+ "swoosh-03": {
+  "pico": 0.3092,
+  "dur": 0.621,
+  "g": -21.57,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swoosh-03.mp3",
+  "origem": "Editing SFX/swoosh 03.mp3",
+  "todos": true
+ },
+ "swoosh-04": {
+  "pico": 0.5058,
+  "dur": 1.42,
+  "g": -19.61,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swoosh-04.mp3",
+  "origem": "Editing SFX/swoosh 04.mp3",
+  "todos": true
+ },
+ "swoosh-05": {
+  "pico": 0.0463,
+  "dur": 0.288,
+  "g": -23.08,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swoosh-05.mp3",
+  "origem": "Editing SFX/swoosh 05.mp3",
+  "todos": true
+ },
+ "swoosh-06": {
+  "pico": 0.1043,
+  "dur": 0.382,
+  "g": -19.78,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/swoosh-06.mp3",
+  "origem": "Editing SFX/swoosh 06.mp3",
+  "todos": true
+ },
+ "termainal-glitch": {
+  "pico": 0.0574,
+  "dur": 2.639,
+  "g": -19.68,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "glitch",
+  "arq": "sons/termainal-glitch.mp3",
+  "origem": "Editing SFX/Termainal Glitch.wav",
+  "todos": true
+ },
+ "throwing": {
+  "pico": 0.0897,
+  "dur": 0.455,
+  "g": -14.19,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/throwing.mp3",
+  "origem": "Editing SFX/throwing.mp3",
+  "todos": true
+ },
+ "ting": {
+  "pico": 0.0806,
+  "dur": 1.385,
+  "g": -18.11,
+  "tipo": "ting",
+  "papeis": [
+   "brilho",
+   "marca"
+  ],
+  "tag": "brilho",
+  "arq": "sons/ting.mp3",
+  "origem": "Editing SFX/Ting.mp3",
+  "todos": true
+ },
+ "ting-ding": {
+  "pico": 0.0806,
+  "dur": 1.385,
+  "g": -18.11,
+  "tipo": "ting",
+  "papeis": [
+   "brilho"
+  ],
+  "tag": "brilho",
+  "arq": "sons/ting-ding.mp3",
+  "origem": "Editing SFX/Ting Ding.mp3",
+  "todos": true
+ },
+ "toong": {
+  "pico": 0.1963,
+  "dur": 2.427,
+  "g": -15.76,
+  "tipo": "impacto",
+  "papeis": [],
+  "tag": "desenho",
+  "arq": "sons/toong.mp3",
+  "origem": "Editing SFX/TOONG.mp3",
+  "todos": true
+ },
+ "transition-short": {
+  "pico": 0.0718,
+  "dur": 0.3,
+  "g": -20.34,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/transition-short.mp3",
+  "origem": "Editing SFX/Transition Short.mp3",
+  "todos": true
+ },
+ "typewriter": {
+  "pico": 1.1947,
+  "dur": 3.82,
+  "g": -15.16,
+  "tipo": "tecla",
+  "papeis": [],
+  "tag": "tecla",
+  "arq": "sons/typewriter.mp3",
+  "origem": "Editing SFX/Typewriter.mp3",
+  "todos": true
+ },
+ "universe-boom-a": {
+  "pico": 0.064,
+  "dur": 7.262,
+  "g": -19.68,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/universe-boom-a.mp3",
+  "origem": "Editing SFX/Universe Boom A.wav",
+  "todos": true
+ },
+ "universe-boom-b": {
+  "pico": 0.5072,
+  "dur": 5.898,
+  "g": -20.45,
+  "tipo": "impacto",
+  "papeis": [
+   "impacto"
+  ],
+  "tag": "impacto",
+  "arq": "sons/universe-boom-b.mp3",
+  "origem": "Editing SFX/Universe Boom B.wav",
+  "todos": true
+ },
+ "vine-boom": {
+  "pico": 0.0408,
+  "dur": 1.137,
+  "g": -20.56,
+  "tipo": "impacto",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/vine-boom.mp3",
+  "origem": "Editing SFX/Vine Boom.mp3",
+  "todos": true
+ },
+ "weird-laush": {
+  "pico": 0.3581,
+  "dur": 1.471,
+  "g": -19.3,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/weird-laush.mp3",
+  "origem": "Editing SFX/Weird Laush Sound Effect By Techno.mp3",
+  "todos": true
+ },
+ "what-what-the-f": {
+  "pico": 0.0973,
+  "dur": 2.445,
+  "g": -19.18,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/what-what-the-f.mp3",
+  "origem": "Editing SFX/what... what the f.....mp3",
+  "todos": true
+ },
+ "whoosh-2": {
+  "pico": 0.0561,
+  "dur": 0.318,
+  "g": -20.4,
+  "tipo": "whoosh",
+  "papeis": [
+   "chicote"
+  ],
+  "tag": "chicote",
+  "arq": "sons/whoosh-2.mp3",
+  "origem": "Editing SFX/Whoosh 2.mp3",
+  "todos": true
+ },
+ "windows-xp-error": {
+  "pico": 0.1479,
+  "dur": 0.868,
+  "g": -21.77,
+  "tipo": "risco",
+  "papeis": [],
+  "tag": "erro",
+  "arq": "sons/windows-xp-error.mp3",
+  "origem": "Editing SFX/windows xp error.mp3",
+  "todos": true
+ },
+ "windows-xp-shutdown": {
+  "pico": 1.0969,
+  "dur": 3.185,
+  "g": -17.0,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "liga-desliga",
+  "arq": "sons/windows-xp-shutdown.mp3",
+  "origem": "Editing SFX/windows xp shutdown.mp3",
+  "todos": true
+ },
+ "windows-xp-start-up": {
+  "pico": 1.1424,
+  "dur": 4.363,
+  "g": -17.29,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "liga-desliga",
+  "arq": "sons/windows-xp-start-up.mp3",
+  "origem": "Editing SFX/windows xp start up.mp3",
+  "todos": true
+ },
+ "wine-glass-shatter": {
+  "pico": 0.0101,
+  "dur": 1.162,
+  "g": -9.55,
+  "tipo": "impacto",
+  "papeis": [],
+  "tag": "impacto",
+  "arq": "sons/wine-glass-shatter.mp3",
+  "origem": "Editing SFX/Wine Glass Shatter.mp3",
+  "todos": true
+ },
+ "writing-2": {
+  "pico": 1.0565,
+  "dur": 1.247,
+  "g": -16.45,
+  "tipo": "risco",
+  "papeis": [
+   "risco"
+  ],
+  "tag": "papel",
+  "arq": "sons/writing-2.mp3",
+  "origem": "Editing SFX/WRITING Sound Effect 2.mp3",
+  "todos": true
+ },
+ "writing-on-keyboard": {
+  "pico": 0.0176,
+  "dur": 6.653,
+  "g": -11.89,
+  "tipo": "tecla",
+  "papeis": [],
+  "tag": "tecla",
+  "arq": "sons/writing-on-keyboard.mp3",
+  "origem": "Editing SFX/Writing on keyboard Sound Effect.mp3",
+  "todos": true
+ },
+ "wrong-answer": {
+  "pico": 0.217,
+  "dur": 0.985,
+  "g": -21.25,
+  "tipo": "risco",
+  "papeis": [
+   "risco"
+  ],
+  "tag": "erro",
+  "arq": "sons/wrong-answer.mp3",
+  "origem": "Editing SFX/Wrong Answer.mp3",
+  "todos": true
+ },
+ "yeay": {
+  "pico": 0.3533,
+  "dur": 0.551,
+  "g": -26.19,
+  "tipo": "efeito",
+  "papeis": [],
+  "tag": "meme",
+  "arq": "sons/yeay.mp3",
+  "origem": "Editing SFX/yeay.mp3",
+  "todos": true
+ }
+}

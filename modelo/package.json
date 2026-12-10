@@ -1,0 +1,12 @@
+{
+  "name": "edicao",
+  "private": true,
+  "description": "Edição feita com o Editor (@eduardosantos.ia). As dependências ficam na pasta do Editor (uma vez só para todos os projetos).",
+  "scripts": {
+    "dev": "remotion studio",
+    "quadros": "node ../../ferramentas/quadros.mjs",
+    "previa": "node ../../ferramentas/renderizar.mjs --qualidade leve",
+    "render": "node ../../ferramentas/renderizar.mjs",
+    "checar": "tsc --noEmit -p ."
+  }
+}

@@ -1,0 +1,10 @@
+.motor/
+node_modules/
+projetos/
+prontos/*
+!prontos/LEIA.txt
+meus-videos/*
+!meus-videos/LEIA.txt
+repos/*
+!repos/catalogo.json
+.DS_Store

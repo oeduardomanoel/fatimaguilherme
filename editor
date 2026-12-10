@@ -1,0 +1,112 @@
+#!/usr/bin/env bash
+# =====================================================================
+# Editor · @eduardosantos.ia — o comando único do Editor.
+# Tudo fica DENTRO desta pasta: as ferramentas em .motor/ (escondida), os projetos em projetos/,
+# os vídeos prontos em prontos/. Nada é instalado fora daqui.
+#   ./editor ajuda      → lista os comandos
+# =====================================================================
+ORIG="$PWD"
+AQUI="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+M="$AQUI/.motor"
+case "$(uname -s)" in MINGW* | MSYS* | CYGWIN*) WIN=1 ;; *) WIN= ;; esac
+if [ -n "$WIN" ]; then
+  export PATH="$M/node:$M/bin:$PATH"
+else
+  export PATH="$M/node/bin:$M/bin:$PATH"
+fi
+export UV_CACHE_DIR="$M/cache-uv" UV_PYTHON_INSTALL_DIR="$M/python" UV_TOOL_DIR="$M/uv-ferramentas" UV_NO_MODIFY_PATH=1 UV_PYTHON_PREFERENCE=only-managed
+export HF_HOME="$M/modelos" HF_HUB_DISABLE_SYMLINKS_WARNING=1 HF_HUB_DISABLE_TELEMETRY=1
+# Windows com acento no caminho: o modelo de transcrição precisa de um caminho sem acento
+if [ -n "$WIN" ] && ! printf '%s' "$AQUI" | LC_ALL=C grep -q '^[ -~]*$'; then export HF_HOME="C:/Users/Public/editor-modelos"; fi
+export npm_config_cache="$M/cache-npm" npm_config_update_notifier=false npm_config_fund=false npm_config_audit=false
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8
+cd "$AQUI" || exit 1
+
+# acha a pasta de um projeto: nome (projetos/<nome>) ou caminho
+proj() {
+  local p="${1:-}"
+  if [ -z "$p" ]; then echo "erro: diga qual projeto (ex.: ./editor $CMD meu-video)" >&2; exit 1; fi
+  for c in "$AQUI/projetos/$p" "$ORIG/$p" "$p"; do
+    if [ -d "$c/src" ]; then (cd "$c" && pwd); return; fi
+  done
+  echo "erro: não achei o projeto \"$p\" (ele fica em projetos/<nome>)" >&2
+  exit 1
+}
+
+# temporários do Remotion Studio (node_modules/.cache dentro de cada projeto, 150–600 MB cada): ao abrir um vídeo no
+# Studio, apaga os dos OUTROS projetos, para nunca acumular (o Studio refaz sozinho quando aquele vídeo é aberto de novo).
+# Só mexe nesses temporários: vídeos, edição, recortes e prévias ficam como estão.
+limpar_cache() {
+  local fica="$1" c
+  for c in "$AQUI"/projetos/*/node_modules/.cache; do
+    [ -d "$c" ] || continue
+    case "$c" in "$fica"/*) continue ;; esac
+    rm -rf "$c"
+  done
+}
+
+CMD="${1:-ajuda}"
+shift 2>/dev/null
+case "$CMD" in
+  instalar) bash ferramentas/instalar.sh "$@" ;;
+  importar-zip|instalar-zip) powershell -NoProfile -ExecutionPolicy Bypass -File ferramentas/importar-zip.ps1 -ZipPath "$1" ;;
+  novo) uv run -q ferramentas/projeto.py novo "$@" ;;
+  info) uv run -q ferramentas/projeto.py info "$@" ;;
+  transcrever) uv run -q ferramentas/transcrever.py "$@" ;;
+  cortar) uv run -q ferramentas/cortar.py "$@" ;;
+  recortar) uv run -q ferramentas/recortar_pessoa.py "$@" ;;
+  biblioteca) uv run -q ferramentas/biblioteca.py "$@" ;;
+  sons)
+    if [ "${1:-}" = onde ]; then shift; P="$(proj "$1")" || exit 1; shift; cd "$P" && node ../../ferramentas/sons_onde.mjs "$@"
+    else uv run -q ferramentas/sons.py "$@"; fi ;;
+  painel) uv run -q ferramentas/painel.py "$@" ;;
+  progresso) uv run -q ferramentas/progresso.py "$@" ;;
+  repos) bash ferramentas/repos.sh "$@" ;;
+  marca) uv run -q ferramentas/marca.py "$@" ;;
+  testar) bash ferramentas/testar.sh "$@" ;;
+  preparar) uv run -q ferramentas/preparar.py "$@" ;;
+  checar) P="$(proj "$1")" || exit 1; cd "$P" && npx tsc --noEmit -p . && echo "ok: código sem erros" && node ../../ferramentas/checar.mjs ;;
+  conferir-som) uv run -q ferramentas/conferir_som.py "$@" ;;
+  ffmpeg | ffprobe) npx remotion "$CMD" "$@" ;;
+  python) uv run -q --no-project python "$@" ;;
+  quadros) P="$(proj "$1")" || exit 1; shift; cd "$P" && node ../../ferramentas/quadros.mjs "$@" ;;
+  previa) P="$(proj "$1")" || exit 1; shift; cd "$P" && node ../../ferramentas/renderizar.mjs --qualidade leve "$@" ;;
+  render) P="$(proj "$1")" || exit 1; shift; cd "$P" && node ../../ferramentas/renderizar.mjs "$@" ;;
+  studio) P="$(proj "$1")" || exit 1; shift; limpar_cache "$P"; cd "$P" && node ../../ferramentas/video_cortado.mjs && npx remotion studio src/index.ts --port "${PORTA:-3000}" "$@" ;;
+  limpar) uv run -q ferramentas/limpar.py "$@" ;;
+  refazer) P="$(proj "$1")" || exit 1; shift; uv run -q ferramentas/cortar.py refazer "$P" "$@" ;;
+  node | npm | npx | uv) "$CMD" "$@" ;;
+  ajuda | *)
+    cat <<'AJUDA'
+Editor · @eduardosantos.ia — comandos (rode na pasta do Editor: ./editor <comando>)
+  instalar                          instala tudo DENTRO desta pasta (uma vez só)
+  importar-zip <arquivo.zip>        extrai skill, sons, catálogo, referências e mídia reconhecida
+  testar                            confere tudo de ponta a ponta com um vídeo de teste sem pessoa (~2 min)
+  repos [instalar [<id> …]]         mostra quais dos 20 repositórios de apoio faltam / baixa os que faltam (em repos/)
+  marca ["#RRGGBB" ["#RRGGBB"]|padrao]  cores da marca: painel de progresso e palavra gigante dos vídeos novos
+  progresso [--navegador]           liga o painel de progresso (http://127.0.0.1:8795) e mostra o endereço
+  progresso <projeto> <etapa> [andando|feito|erro]   marca uma etapa à mão no painel (ex.: montar)
+  novo <nome> <video>               cria projetos/<nome> a partir do vídeo
+  info <video>                      tamanho, fps, duração e HDR de um vídeo
+  transcrever <video> <saida.json>  transcreve a fala palavra por palavra
+  cortar analisar|montar …          tira pausas e repetições / monta o vídeo cortado no projeto
+  recortar <projeto>                recorta a pessoa do fundo no vídeo inteiro e mede a cabeça (src/cabeca.json)
+  biblioteca [efeitos] [busca]      os efeitos sonoros (Editing SFX/); o Editor v3 não usa música
+  sons todos <projeto>              prepara os 198 efeitos da Editing SFX (o projeto novo já nasce com eles)
+  sons usar <projeto> "<arq>" <nome>   prepara UM efeito a mais da Editing SFX no projeto (única fonte de efeitos)
+  sons lista [--tag riso]           os efeitos prontos por papel e por assunto (nome para o <Som>)
+  sons onde <projeto> [segundo]     qual efeito toca em cada momento da edição (para trocar ou tirar um som)
+  painel video <video> <saida.jpg>  um quadro a cada 2 s de um vídeo (para olhar)
+  preparar video|imagem|quadro|rosto …  converte mídia; tira um quadro de um vídeo (fotos); recorta o rosto (notificação)
+  checar <projeto>                  confere o código da edição
+  quadros <projeto> 0.5 2.1 …       tira quadros da edição e monta um painel
+  studio <projeto>                  abre o Remotion Studio (http://localhost:3000)
+  previa <projeto>                  vídeo leve para conferir com som
+  render <projeto>                  vídeo final (vai para a pasta prontos/)
+  limpar [<projeto>] [--sim]        libera espaço: mostra quanto dá (com --sim, apaga) dos vídeos já renderizados
+  refazer <projeto>                 refaz o vídeo cortado de um projeto limpo (o studio e o render já fazem sozinhos)
+  conferir-som <video> <projeto>    confere se os efeitos estão no som (e no volume certo perto da voz)
+  ffprobe | ffmpeg | python …       ferramentas de apoio (as do próprio Editor)
+AJUDA
+    ;;
+esac

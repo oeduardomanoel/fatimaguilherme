@@ -1,0 +1,6 @@
+editor text eol=lf
+*.sh text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

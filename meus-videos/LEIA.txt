@@ -1,0 +1,8 @@
+Coloque aqui os vídeos que você gravou (direto do celular ou da câmera).
+Depois é só pedir para a IA: "edita o vídeo <nome do arquivo>. O CTA é comenta <PALAVRA>."
+
+Dicas de gravação:
+- Na vertical (9:16), com o rosto bem iluminado e o celular na altura dos olhos.
+- Desligue o "Vídeo HDR" nos ajustes da câmera (as cores ficam mais fiéis na edição).
+- 4K 60 fps fica incrível; 1080p 30 fps também funciona.
+- Pode errar e repetir a frase: o Editor tira as pausas e a tentativa repetida.

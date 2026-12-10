@@ -1,0 +1,9 @@
+{
+ "fps": 30,
+ "frames": 300,
+ "duracao": 10,
+ "video": "video.mp4",
+ "audio": "voz.wav",
+ "cor": "limao",
+ "nome": ""
+}

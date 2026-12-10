@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor · progresso</title>
+<style>
+  @font-face { font-family: "InterP"; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "InterP"; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "InterP"; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+
+  /* tema claro (padrão) */
+  :root {
+    --fundo: #F5F4F0; --cartao: #FFFFFF; --borda: #E6E4DC; --texto: #121212; --apoio: #6E6C65; --trilho: #ECEAE2;
+    --cor: #C5F25C; --tinta: #1B2408; --sombra: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05);
+  }
+  :root[data-tema="escuro"] {
+    --fundo: #121212; --cartao: #1C1C1C; --borda: #2A2A2A; --texto: #F2F2F0; --apoio: #9A9A95; --trilho: #2D2D2D;
+    --sombra: 0 1px 2px rgba(0,0,0,.3);
+  }
+  :root[data-cor="amarelo"] { --cor: #EFE36B; --tinta: #2A2606; }
+  :root[data-cor="lilas"]   { --cor: #C6B8FF; --tinta: #1F1638; }
+  :root[data-cor="mono"]    { --cor: #121212; --tinta: #FFFFFF; }
+  :root[data-tema="escuro"][data-cor="mono"] { --cor: #F2F2F0; --tinta: #121212; }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--fundo); color: var(--texto); }
+  body { font-family: "InterP", Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; transition: background .3s, color .3s; }
+  .pagina { max-width: 720px; margin: 0 auto; padding: 40px 16px 120px; }
+  .rotulo { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--apoio); }
+  h1 { font-size: 26px; font-weight: 700; letter-spacing: -.02em; margin: 6px 0 4px; }
+  .sub { font-size: 14px; color: var(--apoio); margin: 0 0 22px; }
+  .sub .vivo { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--cor); margin-right: 7px; vertical-align: 1px; box-shadow: 0 0 0 0 var(--cor); animation: pulsa 2s infinite; }
+  :root[data-tema="claro"] .sub .vivo, :root:not([data-tema]) .sub .vivo { outline: 1px solid rgba(0,0,0,.12); }
+  @keyframes pulsa { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--cor) 70%, transparent); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 18px; box-shadow: var(--sombra); transition: background .3s, border-color .3s; }
+  .total { padding: 20px 22px 22px; margin-bottom: 26px; }
+  .total .linha { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .total .nome { font-size: 15px; font-weight: 600; }
+  .total .pct { font-size: 44px; font-weight: 700; letter-spacing: -.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+  .total .barra { height: 12px; margin-top: 14px; }
+  .total .rodape { display: flex; justify-content: space-between; margin-top: 10px; font-size: 13px; color: var(--apoio); font-variant-numeric: tabular-nums; }
+
+  .grupo { margin-bottom: 22px; }
+  .grupo .cab { display: flex; justify-content: space-between; align-items: baseline; padding: 0 4px 10px; }
+  .grupo .cab b { font-size: 15px; font-weight: 700; }
+  .grupo .cab span { font-size: 13px; color: var(--apoio); font-variant-numeric: tabular-nums; }
+  .etapas { padding: 6px 0; }
+  .etapa { display: grid; grid-template-columns: 26px 1fr auto; gap: 4px 12px; align-items: center; padding: 12px 18px; }
+  .etapa + .etapa { border-top: 1px solid var(--borda); }
+  .icone { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; border: 1.5px solid var(--borda); transition: all .3s; }
+  .etapa.feito .icone { background: var(--cor); border-color: var(--cor); }
+  .etapa.feito .icone svg { display: block; }
+  .icone svg { display: none; width: 12px; height: 12px; }
+  .icone svg path { stroke: var(--tinta); }
+  .etapa.andando .icone { border-color: var(--cor); border-top-color: transparent; animation: gira .9s linear infinite; }
+  :root:not([data-tema="escuro"]):not([data-cor="mono"]) .etapa.andando .icone { border-color: color-mix(in srgb, var(--cor) 100%, #000 18%); border-top-color: transparent; }
+  .etapa.erro .icone { border-color: #E5484D; background: #E5484D; }
+  @keyframes gira { to { transform: rotate(360deg); } }
+  .etapa .nome { font-size: 15px; font-weight: 600; }
+  .etapa.esperando .nome { color: var(--apoio); font-weight: 400; }
+  .etapa .pct { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--apoio); min-width: 44px; text-align: right; }
+  .etapa.andando .pct, .etapa.feito .pct { color: var(--texto); }
+  .etapa .barra { grid-column: 2 / 4; height: 6px; }
+  .etapa .det { grid-column: 2 / 4; font-size: 13px; color: var(--apoio); font-variant-numeric: tabular-nums; margin-top: -1px; }
+  .etapa.esperando .barra { opacity: .6; }
+  .etapa.erro .det { color: #E5484D; }
+  .total.erro #tetapa { color: #E5484D; }
+
+  .barra { background: var(--trilho); border-radius: 99px; overflow: hidden; position: relative; }
+  .barra i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--cor); transition: width .9s cubic-bezier(.16,1,.3,1), background .3s; position: relative; }
+  :root:not([data-tema="escuro"]) .barra i { box-shadow: inset 0 0 0 1px rgba(0,0,0,.06); }
+  .andando .barra i::after, .total.andando .barra i::after { content: ""; position: absolute; inset: 0; border-radius: inherit;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,.55) 50%, transparent 100%); background-size: 200% 100%; animation: brilho 1.6s linear infinite; }
+  :root[data-tema="escuro"] .andando .barra i::after { background-image: linear-gradient(90deg, transparent 0%, rgba(255,255,255,.35) 50%, transparent 100%); }
+  @keyframes brilho { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+  .pronto { display: none; margin-top: 8px; padding: 16px 18px; font-size: 14px; }
+  .pronto.on { display: block; }
+  .pronto b { font-weight: 700; }
+  .pronto code { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: var(--apoio); }
+
+  /* seletor (só no modo de demonstração ou com ?ajustar) */
+  .ajuste { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); display: none; gap: 14px; align-items: center; flex-wrap: wrap; justify-content: center;
+    padding: 10px 14px; border-radius: 99px; background: var(--cartao); border: 1px solid var(--borda); box-shadow: 0 10px 30px rgba(0,0,0,.12); font-size: 13px; max-width: calc(100% - 32px); }
+  .ajuste.on { display: flex; }
+  .ajuste .g { display: flex; gap: 6px; align-items: center; }
+  .ajuste .t { color: var(--apoio); margin-right: 2px; }
+  .ajuste button { font: inherit; font-size: 13px; font-weight: 600; border: 1px solid var(--borda); background: transparent; color: var(--texto); padding: 6px 12px; border-radius: 99px; cursor: pointer; }
+  .ajuste button.on { background: var(--texto); color: var(--fundo); border-color: var(--texto); }
+  .ajuste .bola { width: 26px; height: 26px; padding: 0; border-radius: 50%; border: 2px solid var(--borda); }
+  .ajuste .bola.on { outline: 2px solid var(--texto); outline-offset: 2px; background-clip: padding-box; }
+  .aviso { font-size: 12px; color: var(--apoio); text-align: center; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="pagina">
+  <div class="rotulo">Editor · @eduardosantos.ia</div>
+  <h1 id="titulo">Carregando…</h1>
+  <p class="sub"><span class="vivo"></span><span id="sub">atualiza sozinho a cada 2 s</span></p>
+
+  <div class="cartao total" id="total">
+    <div class="linha"><span class="nome">Total</span><span class="pct" id="tpct">0%</span></div>
+    <div class="barra"><i id="tbarra"></i></div>
+    <div class="rodape"><span id="tetapa">—</span><span id="tfalta"></span></div>
+  </div>
+
+  <div id="grupos"></div>
+  <div class="cartao pronto" id="pronto"></div>
+  <p class="aviso" id="aviso"></p>
+</div>
+
+<div class="ajuste" id="ajuste">
+  <div class="g"><span class="t">Tema</span>
+    <button data-tema="claro">Claro</button><button data-tema="escuro">Escuro</button></div>
+  <div class="g"><span class="t">Cor</span>
+    <button class="bola" data-cor="limao" title="Verde limão (#C5F25C)" style="background:#C5F25C"></button>
+    <button class="bola" data-cor="amarelo" title="Amarelo (o do aluno)" style="background:#EFE36B"></button>
+    <button class="bola" data-cor="lilas" title="Lilás (o da Motion)" style="background:#C6B8FF"></button>
+    <button class="bola" data-cor="mono" title="Preto / branco" style="background:linear-gradient(135deg,#121212 50%,#F2F2F0 50%)"></button></div>
+</div>
+
+<script>
+// ======================================================================
+// Painel de progresso do Editor. Lê o progresso.json a cada 2 s (servido pelo ./editor painel)
+// e mostra cada etapa com barra, contagem e porcentagem. ?demo = dados de exemplo andando sozinhos.
+// Formato do progresso.json:
+// { "titulo": "Editando “meu-video”", "inicio": 1732450000, "tema": "claro", "cor": "limao",
+//   "grupos": [ { "nome": "meu-video", "etapas": [
+//      { "nome": "Recortar você do fundo", "estado": "andando", "feito": 812, "total": 1517, "unidade": "quadros", "detalhe": "" } ] } ],
+//   "pronto": "prontos/meu-video_2160x3840.mp4" }
+// estado: "esperando" | "andando" | "feito" | "erro"
+// ======================================================================
+const q = new URLSearchParams(location.search);
+const DEMO = q.has("demo");
+const raiz = document.documentElement;
+const $ = (id) => document.getElementById(id);
+const num = (n) => Number(n).toLocaleString("pt-BR");
+const check = '<svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.3 2.3 4.7-5" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+let escolhaManual = false;
+let marcaAtual = null;
+// cor da marca da pessoa (./editor marca): vira a cor das barras; a tinta (texto sobre a cor) sai preta ou branca pelo contraste
+function usarMarca(m) {
+  if (!m || !/^#[0-9A-Fa-f]{6}$/.test(m.cor || "")) return;
+  marcaAtual = m;
+  const h = m.cor.slice(1), lum = (0.2126 * parseInt(h.slice(0, 2), 16) + 0.7152 * parseInt(h.slice(2, 4), 16) + 0.0722 * parseInt(h.slice(4, 6), 16)) / 255;
+  let b = document.querySelector('button[data-cor="marca"]');
+  if (!b) {
+    b = document.createElement("button"); b.className = "bola"; b.dataset.cor = "marca";
+    document.querySelector(".ajuste .bola").before(b);
+    b.addEventListener("click", () => { escolhaManual = true; aplicarTema(raiz.dataset.tema, "marca"); try { localStorage.setItem("painel", JSON.stringify({ tema: raiz.dataset.tema, cor: "marca" })); } catch (e) {} });
+  }
+  b.title = `Sua marca (${m.cor})`; b.style.background = m.cor;
+  b.dataset.tinta = lum > 0.6 ? "#121212" : "#FFFFFF";
+}
+function aplicarTema(tema, cor) {
+  if (tema) raiz.dataset.tema = tema;
+  if (cor === "marca" && !marcaAtual) cor = "limao";
+  if (cor) raiz.dataset.cor = cor;
+  if (raiz.dataset.cor === "marca") {
+    raiz.style.setProperty("--cor", marcaAtual.cor);
+    raiz.style.setProperty("--tinta", document.querySelector('button[data-cor="marca"]').dataset.tinta);
+  } else { raiz.style.removeProperty("--cor"); raiz.style.removeProperty("--tinta"); }
+  document.querySelectorAll("[data-tema]").forEach((b) => b.tagName === "BUTTON" && b.classList.toggle("on", b.dataset.tema === raiz.dataset.tema));
+  document.querySelectorAll("button[data-cor]").forEach((b) => b.classList.toggle("on", b.dataset.cor === raiz.dataset.cor));
+}
+document.querySelectorAll(".ajuste button").forEach((b) => b.addEventListener("click", () => {
+  escolhaManual = true;
+  aplicarTema(b.dataset.tema, b.dataset.cor);
+  try { localStorage.setItem("painel", JSON.stringify({ tema: raiz.dataset.tema, cor: raiz.dataset.cor })); } catch (e) {}
+}));
+
+function frac(e) {
+  if (e.estado === "feito") return 1;
+  if (typeof e.p === "number") return Math.max(0, Math.min(1, e.p));
+  if (e.total) return Math.max(0, Math.min(1, (e.feito || 0) / e.total));
+  return e.estado === "andando" ? 0.5 : 0;
+}
+function tempo(s) {
+  s = Math.max(0, Math.round(s));
+  if (s < 60) return `${s} s`;
+  const m = Math.round(s / 60);
+  return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`;
+}
+
+function vazio() {
+  $("titulo").textContent = "Nada rodando agora";
+  $("total").style.display = "none";
+  $("grupos").innerHTML = ""; $("grupos").dataset.n = "";
+  $("pronto").classList.remove("on");
+  $("aviso").textContent = "Quando o Claude começar a editar ou a renderizar, as etapas aparecem aqui sozinhas.";
+}
+
+function desenhar(d) {
+  if (d.marca) usarMarca(d.marca);
+  if (!escolhaManual) aplicarTema(d.tema || "claro", d.cor || "limao");
+  if (d.vazio || !d.grupos || !d.grupos.length) return vazio();
+  $("total").style.display = "";
+  $("aviso").textContent = "";
+  $("titulo").textContent = d.titulo || "Editor";
+  const todas = d.grupos.flatMap((g) => g.etapas);
+  const pesos = todas.map((e) => e.peso || 1);
+  const soma = pesos.reduce((a, b) => a + b, 0) || 1;
+  const p = todas.reduce((a, e, i) => a + frac(e) * pesos[i], 0) / soma;
+  const pct = Math.floor(p * 100 + 1e-9);
+  $("tpct").textContent = `${pct}%`;
+  $("tbarra").style.width = `${p * 100}%`;
+  $("total").classList.toggle("andando", p < 1);
+  const feitas = todas.filter((e) => e.estado === "feito").length;
+  const atual = todas.find((e) => e.estado === "andando");
+  const erro = todas.find((e) => e.estado === "erro");
+  $("total").classList.toggle("erro", Boolean(erro));
+  $("tetapa").textContent = erro ? `parou em: ${erro.nome.toLowerCase()} (o Claude está vendo)` : p >= 1 ? `${todas.length} de ${todas.length} etapas · pronto` : `etapa ${Math.min(todas.length, feitas + 1)} de ${todas.length}${atual ? " · " + atual.nome.toLowerCase() : ""}`;
+  const agora = p >= 1 && d.ultimo ? d.ultimo : d.agora || Date.now() / 1000; // terminou: conta até a última etapa, não até agora
+  const passou = d.inicio ? agora - d.inicio : 0;
+  $("tfalta").textContent = erro ? "" : p >= 1 ? (passou ? `levou ${tempo(passou)}` : "") : (passou > 20 && p > 0.04 ? `faltam ~${tempo(passou * (1 - p) / p)}` : "calculando…");
+
+  const html = d.grupos.map((g) => {
+    const gp = g.etapas.reduce((a, e) => a + frac(e), 0) / (g.etapas.length || 1);
+    const linhas = g.etapas.map((e) => {
+      const f = frac(e);
+      const est = e.estado || "esperando";
+      let det = e.detalhe || "";
+      if (e.total && est !== "esperando") det = `${num(Math.min(e.feito || 0, e.total))} de ${num(e.total)}${e.unidade ? " " + e.unidade : ""}${det ? " · " + det : ""}`;
+      if (est === "esperando" && !det) det = "na fila";
+      if (est === "andando" && e.manual && !det) det = "o Claude está escrevendo";
+      if (est === "andando" && !e.manual && e.t && agora - e.t > 180) det += `${det ? " · " : ""}sem novidade há ${tempo(agora - e.t)}`;
+      if (est === "erro" && !det) det = "deu erro: o Claude está vendo o que houve";
+      return `<div class="etapa ${est}"><div class="icone">${check}</div><div class="nome">${e.nome}</div>`
+        + `<div class="pct">${est === "esperando" ? "" : Math.floor(f * 100) + "%"}</div>`
+        + `<div class="barra"><i style="width:${f * 100}%"></i></div><div class="det">${det}</div></div>`;
+    }).join("");
+    const cab = d.grupos.length > 1 ? `<div class="cab"><b>${g.nome}</b><span>${Math.floor(gp * 100)}%</span></div>` : "";
+    return `<div class="grupo">${cab}<div class="cartao etapas">${linhas}</div></div>`;
+  }).join("");
+  // atualiza sem piscar: só troca o que mudou (mantém a animação das barras)
+  const alvo = $("grupos");
+  const assinatura = d.grupos.map((g) => g.nome + ":" + g.etapas.map((e) => e.nome).join(",")).join("|");
+  if (!alvo.children.length || alvo.dataset.n !== assinatura) { alvo.innerHTML = html; alvo.dataset.n = assinatura; }
+  else {
+    const tmp = document.createElement("div"); tmp.innerHTML = html;
+    tmp.querySelectorAll(".etapa").forEach((nova, i) => {
+      const velha = alvo.querySelectorAll(".etapa")[i];
+      if (!velha) return;
+      velha.className = nova.className;
+      velha.querySelector(".nome").textContent = nova.querySelector(".nome").textContent;
+      velha.querySelector(".pct").textContent = nova.querySelector(".pct").textContent;
+      velha.querySelector(".det").textContent = nova.querySelector(".det").textContent;
+      velha.querySelector(".barra i").style.width = nova.querySelector(".barra i").style.width;
+    });
+    tmp.querySelectorAll(".cab span").forEach((s, i) => { const v = alvo.querySelectorAll(".cab span")[i]; if (v) v.textContent = s.textContent; });
+  }
+  const pr = $("pronto");
+  pr.classList.toggle("on", Boolean(d.pronto || d.fim) && p >= 1 && !erro);
+  if (d.pronto) pr.innerHTML = `<b>Pronto ✓</b> o vídeo está em <code>${d.pronto}</code>`;
+  else if (d.fim) pr.innerHTML = `<b>Pronto ✓</b> ${d.fim.replace(/(prontos\/[^ ]+)/g, "<code>$1</code>")}`;
+}
+
+// ---------- modo real: lê o progresso.json ----------
+async function buscar() {
+  try {
+    const r = await fetch(`progresso.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    desenhar(await r.json());
+  } catch (e) {
+    $("aviso").textContent = "O painel desligou (ele se desliga sozinho depois de um tempo parado). Quando o Claude começar outra etapa, ele liga de novo: é só recarregar esta página.";
+  }
+}
+
+// ---------- modo demonstração (?demo): dados de exemplo ----------
+function demo() {
+  const ETAPAS = [
+    ["Transcrever a fala", 1, "", "15 s de áudio"],
+    ["Cortar pausas e repetições", 1, "", "29,7 s → 25,3 s"],
+    ["Recortar você do fundo", 1517, "quadros", ""],
+    ["Montar o rascunho da edição", 1, "", "15 planos · 11 palavras atrás da cabeça"],
+    ["Painel de quadros para conferir", 12, "quadros", ""],
+    ["Studio · sua aprovação", 1, "", "abra o link e aprove"],
+    ["Render 4K", 1517, "quadros", "2160×3840 · 60 qps"],
+    ["Conferir o som", 1, "", "voz + 41 efeitos da Editing SFX"],
+  ];
+  const VEL = [0.25, 0.2, 0.06, 0.18, 0.2, 0.3, 0.035, 0.3];
+  const grupos = [{ nome: "meu-video", f: 0 }, { nome: "video-2", f: -9 }];
+  const t0 = Date.now() / 1000 - 70;
+  let k = 0;
+  function passo() {
+    k += 1;
+    const d = { titulo: "Lote: 2 vídeos", inicio: t0, grupos: [], pronto: "prontos/" };
+    for (const g of grupos) {
+      g.f += 0.35;
+      let resto = g.f;
+      const etapas = ETAPAS.map(([nome, total, unidade, detalhe], i) => {
+        const dur = 1 / VEL[i];
+        const pr = Math.max(0, Math.min(1, resto / dur));
+        resto -= dur;
+        const estado = pr >= 1 ? "feito" : pr > 0 ? "andando" : "esperando";
+        return { nome, total: total > 1 ? total : 0, feito: Math.round(pr * total), p: pr, unidade, detalhe: estado === "esperando" ? "" : detalhe, estado };
+      });
+      d.grupos.push({ nome: g.nome, etapas });
+    }
+    d.pronto = "prontos/meu-video_2160x3840.mp4 e prontos/video-2_2160x3840.mp4";
+    if (d.grupos.every((g) => g.etapas.every((e) => e.estado === "feito"))) { setTimeout(() => { grupos[0].f = 0; grupos[1].f = -9; }, 5000); }
+    desenhar(d);
+  }
+  passo();
+  if (q.has("foto")) { for (let i = 1; i < Number(q.get("foto")); i++) passo(); return; } // um quadro parado (para print)
+  setInterval(passo, 1000);
+  $("aviso").textContent = "dados de exemplo · escolha o tema e a cor aqui embaixo";
+}
+
+try { const s = JSON.parse(localStorage.getItem("painel") || "null"); if (s && (DEMO || q.has("ajustar"))) { escolhaManual = true; aplicarTema(s.tema, s.cor); } } catch (e) {}
+if (q.has("tema") || q.has("cor")) { escolhaManual = true; aplicarTema(q.get("tema") || "claro", q.get("cor") || "limao"); }
+if (!raiz.dataset.tema) aplicarTema("claro", "limao");
+if (DEMO || q.has("ajustar")) $("ajuste").classList.add("on");
+if (DEMO) demo(); else { buscar(); setInterval(buscar, 2000); }
+</script>
+</body>
+</html>

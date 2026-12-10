@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "repos": [
+    {"id":"remotion","url":"https://github.com/remotion-dev/remotion.git","papel":"motor de vídeo React"},
+    {"id":"hyperframes","url":"https://github.com/heygen-com/hyperframes.git","papel":"HTML para vídeo"},
+    {"id":"anime","url":"https://github.com/juliangarnier/anime.git","papel":"timeline"},
+    {"id":"react-spring","url":"https://github.com/pmndrs/react-spring.git","papel":"animação de mola"},
+    {"id":"pixijs","url":"https://github.com/pixijs/pixijs.git","papel":"gráficos 2D GPU"},
+    {"id":"p5.js","url":"https://github.com/processing/p5.js.git","papel":"visuais generativos"},
+    {"id":"paper.js","url":"https://github.com/paperjs/paper.js.git","papel":"vetores"},
+    {"id":"matter-js","url":"https://github.com/liabru/matter-js.git","papel":"física 2D"},
+    {"id":"three.js","url":"https://github.com/mrdoob/three.js.git","papel":"cenas 3D"},
+    {"id":"rapier","url":"https://github.com/dimforge/rapier.git","papel":"colisões 3D"},
+    {"id":"ogl","url":"https://github.com/oframe/ogl.git","papel":"shaders"},
+    {"id":"tsparticles","url":"https://github.com/tsparticles/tsparticles.git","papel":"partículas"},
+    {"id":"gltf-transform","url":"https://github.com/donmccurdy/glTF-Transform.git","papel":"otimização glTF"},
+    {"id":"gl-transitions","url":"https://github.com/gl-transitions/gl-transitions.git","papel":"transições shader"},
+    {"id":"obs-studio","url":"https://github.com/obsproject/obs-studio.git","papel":"captura"},
+    {"id":"chatterbox","url":"https://github.com/resemble-ai/chatterbox.git","papel":"narração"},
+    {"id":"tone.js","url":"https://github.com/Tonejs/Tone.js.git","papel":"síntese e efeitos"},
+    {"id":"faster-whisper","url":"https://github.com/SYSTRAN/faster-whisper.git","papel":"transcrição"},
+    {"id":"opencut","url":"https://github.com/OpenCut-app/OpenCut.git","papel":"timeline alternativa"},
+    {"id":"ffmpeg","url":"https://github.com/FFmpeg/FFmpeg.git","papel":"codec e entrega"}
+  ]
+}
